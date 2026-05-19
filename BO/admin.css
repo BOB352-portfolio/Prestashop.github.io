@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#000;
+    padding:30px;
+    border-right:2px solid #ff6600;
+}
+
+.sidebar h2{
+    color:#ff6600;
+    margin-bottom:40px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:15px 0;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.sidebar ul li:hover{
+    color:#ff6600;
+}
+
+/* MAIN */
+
+.main-content{
+    flex:1;
+    padding:30px;
+}
+
+header{
+    margin-bottom:40px;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-bottom:50px;
+}
+
+.card{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(255,102,0,0.3);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#ff6600;
+}
+
+.card p{
+    font-size:28px;
+}
+
+/* TABLE */
+
+.products-table{
+    background:#1b1b1b;
+    padding:20px;
+    border-radius:15px;
+}
+
+.products-table h2{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    padding:15px;
+    text-align:left;
+    border-bottom:1px solid #333;
+}
+
+table th{
+    color:#ff6600;
+}
